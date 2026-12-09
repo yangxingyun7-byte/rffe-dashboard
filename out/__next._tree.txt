@@ -1,2 +1,2 @@
 :HL["/rffe-dashboard/_next/static/chunks/0d67od6cl5-uh.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"B3kR_Rbs05EB7eDZ_QNy0"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"I9x7ycWWJN0tS3EGJMcu1"}
